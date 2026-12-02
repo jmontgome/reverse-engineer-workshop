@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.5)
+cmake_minimum_required(VERSION 3.15)
 project(reverse_engineer_workshop C)
 
 set(CMAKE_C_STANDARD 11)
